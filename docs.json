@@ -1258,5 +1258,25 @@
     "pdf": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_7_Nguyen_Hue_2026-2027.pdf",
     "file": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_7_Nguyen_Hue_2026-2027.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề kiểm tra chất lượng Toán 12 Trường THPT Phan Châu Trinh năm học 2025-2026 – Mã đề 0104",
+    "truong": "THPT Phan Châu Trinh",
+    "khoi": "Lớp 12",
+    "loai": "Kiểm tra chất lượng",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Kiem_Tra_Chat_Luong_Toan_12_Phan_Chau_Trinh_2025-2026_Ma_De_0104.pdf",
+    "file": "tai-lieu/De_Kiem_Tra_Chat_Luong_Toan_12_Phan_Chau_Trinh_2025-2026_Ma_De_0104.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi thử tuyển sinh vào lớp 10 Toán 9 Trường THCS Chu Văn An năm 2026",
+    "truong": "THCS Chu Văn An",
+    "khoi": "Lớp 9",
+    "loai": "Thi thử tuyển sinh 10",
+    "nam": "2026",
+    "pdf": "tai-lieu/De_Thi_Thu_Tuyen_Sinh_Vao_Lop_10_Toan_9_Chu_Van_An_2026.pdf",
+    "file": "tai-lieu/De_Thi_Thu_Tuyen_Sinh_Vao_Lop_10_Toan_9_Chu_Van_An_2026.docx",
+    "auto": true
   }
 ]
