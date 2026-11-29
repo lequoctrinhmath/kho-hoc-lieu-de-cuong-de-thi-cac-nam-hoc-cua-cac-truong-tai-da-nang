@@ -40,11 +40,14 @@ TYPES = [
     ("De_HSG_Cap_Truong",         ("Học sinh giỏi", "Đề thi học sinh giỏi cấp trường")),
     ("De_HSG",                    ("Học sinh giỏi", "Đề thi học sinh giỏi")),
     ("De_Tuyen_Sinh_10",          ("Tuyển sinh 10", "Đề thi tuyển sinh lớp 10")),
+    ("De_Thi_Thu_Tuyen_Sinh_Vao_Lop_10", ("Thi thử tuyển sinh 10", "Đề thi thử tuyển sinh vào lớp 10")),
+    ("De_Thi_Thu_Tuyen_Sinh_10",  ("Thi thử tuyển sinh 10", "Đề thi thử tuyển sinh vào lớp 10")),
     ("De_Thi_Thu",                ("Thi thử", "Đề thi thử")),
+    ("De_Kiem_Tra_Chat_Luong",    ("Kiểm tra chất lượng", "Đề kiểm tra chất lượng")),
     ("De_Kiem_Tra",               ("Giữa kì I", "Đề kiểm tra")),
 ]
 
-YEAR = re.compile(r"^\d{4}-\d{4}$")
+YEAR = re.compile(r"^20\d{2}(-20\d{2})?$")   # 2026 hoặc 2025-2026
 
 
 def parse(stem):
@@ -156,7 +159,7 @@ def build_entry(stem, parsed, f, schools):
     if grade.isdigit() and int(grade) >= 10 and school.startswith("THCS "):
         school = "THPT " + school[5:]          # lớp 10-12 thì là trường THPT
     return {
-        "ten": f"{head} Toán {grade} Trường {school} năm học {year}{note_text(note)}",
+        "ten": f"{head} Toán {grade} Trường {school} " + (f"năm học {year}" if "-" in year else f"năm {year}") + note_text(note),
         "truong": school,
         "khoi": f"Lớp {grade}",
         "loai": loai,
