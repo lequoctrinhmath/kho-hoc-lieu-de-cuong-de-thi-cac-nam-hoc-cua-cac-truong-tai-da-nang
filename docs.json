@@ -1168,5 +1168,75 @@
     "pdf": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Phan_Dinh_Phung_2025-2026.pdf",
     "file": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Phan_Dinh_Phung_2025-2026.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 2 Toán 9 Trường THCS Kim Đồng năm học 2025-2026",
+    "truong": "THCS Kim Đồng",
+    "khoi": "Lớp 9",
+    "loai": "Cuối kì II",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Kim_Dong_2025-2026.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Kim_Dong_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 2 Toán 9 Trường THCS Lê Độ năm học 2025-2026",
+    "truong": "THCS Lê Độ",
+    "khoi": "Lớp 9",
+    "loai": "Cuối kì II",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Le_Do_2025-2026.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Le_Do_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 2 Toán 9 Trường THCS Nguyễn Thị Minh Khai năm học 2025-2026",
+    "truong": "THCS Nguyễn Thị Minh Khai",
+    "khoi": "Lớp 9",
+    "loai": "Cuối kì II",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Nguyen_Thi_Minh_Khai_2025-2026.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Nguyen_Thi_Minh_Khai_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 2 Toán 9 Trường THCS Nguyễn Trãi năm học 2025-2026",
+    "truong": "THCS Nguyễn Trãi",
+    "khoi": "Lớp 9",
+    "loai": "Cuối kì II",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Nguyen_Trai_2025-2026.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Nguyen_Trai_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 2 Toán 9 Trường THCS Tran Quang Khai năm học 2025-2026",
+    "truong": "THCS Tran Quang Khai",
+    "khoi": "Lớp 9",
+    "loai": "Cuối kì II",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Tran_Quang_Khai_2025-2026.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Tran_Quang_Khai_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 2 Toán 9 Trường THCS Trưng Vương năm học 2025-2026",
+    "truong": "THCS Trưng Vương",
+    "khoi": "Lớp 9",
+    "loai": "Cuối kì II",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Trung_Vuong_2025-2026.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_2_Toan_9_Trung_Vuong_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề cương ôn tập cuối kì 2 Toán 9 Trường THCS Nguyen Hong Anh năm học 2025-2026",
+    "truong": "THCS Nguyen Hong Anh",
+    "khoi": "Lớp 9",
+    "loai": "Đề cương",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_2_Toan_9_Nguyen_Hong_Anh_2025-2026.pdf",
+    "file": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_2_Toan_9_Nguyen_Hong_Anh_2025-2026.docx",
+    "auto": true
   }
 ]
