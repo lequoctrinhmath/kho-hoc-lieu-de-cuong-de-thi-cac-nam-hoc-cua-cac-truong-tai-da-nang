@@ -38,8 +38,13 @@ TYPES = [
     ("De_Giua_Ki_2",              ("Giữa kì II", "Đề thi giữa kì 2")),
     ("De_Cuoi_Ki_2",              ("Cuối kì II", "Đề thi cuối kì 2")),
     ("De_HSG_Cap_Truong",         ("Học sinh giỏi", "Đề thi học sinh giỏi cấp trường")),
-    ("De_Thi_HSG",                ("Học sinh giỏi", "Đề thi học sinh giỏi")),
+    ("De_HSG",                    ("Học sinh giỏi", "Đề thi học sinh giỏi")),
     ("De_Thi_HSG_Cap_Truong",     ("Học sinh giỏi", "Đề thi học sinh giỏi cấp trường")),
+    ("De_Thi_HSG",                ("Học sinh giỏi", "Đề thi học sinh giỏi")),
+    ("De_Hoc_Sinh_Gioi_Cap_Truong", ("Học sinh giỏi", "Đề thi học sinh giỏi cấp trường")),
+    ("De_Hoc_Sinh_Gioi",          ("Học sinh giỏi", "Đề thi học sinh giỏi")),
+    ("De_Thi_Hoc_Sinh_Gioi_Cap_Truong", ("Học sinh giỏi", "Đề thi học sinh giỏi cấp trường")),
+    ("De_Thi_Hoc_Sinh_Gioi",      ("Học sinh giỏi", "Đề thi học sinh giỏi")),
     ("De_Tuyen_Sinh_10",          ("Tuyển sinh 10", "Đề thi tuyển sinh lớp 10")),
     ("De_Thi_Thu_Tuyen_Sinh_Vao_Lop_10", ("Thi thử tuyển sinh 10", "Đề thi thử tuyển sinh vào lớp 10")),
     ("De_Thi_Thu_Tuyen_Sinh_10",  ("Thi thử tuyển sinh 10", "Đề thi thử tuyển sinh vào lớp 10")),
@@ -47,6 +52,9 @@ TYPES = [
     ("De_Kiem_Tra_Chat_Luong",    ("Kiểm tra chất lượng", "Đề kiểm tra chất lượng")),
     ("De_Kiem_Tra",               ("Giữa kì I", "Đề kiểm tra")),
 ]
+
+# Thử tiền tố DÀI trước, ngắn sau -> thứ tự các dòng ở trên không còn quan trọng
+TYPES.sort(key=lambda t: -len(t[0]))
 
 YEAR = re.compile(r"^20\d{2}(-20\d{2})?$")   # 2026 hoặc 2025-2026
 
@@ -98,7 +106,7 @@ def main():
     if FOLDER.exists():
         for p in sorted(FOLDER.iterdir()):
             ext = p.suffix.lower()
-            if ext in (".pdf", ".docx"):
+            if ext in (".pdf", ".docx") and not p.stem.startswith("Loi_Giai_"):
                 files.setdefault(p.stem, {})[ext] = f"tai-lieu/{p.name}"
 
     def stem_of(d):
