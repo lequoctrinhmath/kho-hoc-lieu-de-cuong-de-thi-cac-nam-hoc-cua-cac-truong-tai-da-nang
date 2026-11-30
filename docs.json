@@ -1288,5 +1288,45 @@
     "pdf": "tai-lieu/De_Thi_HSG_Toan_7_Trung_Vuong_2025-2026.pdf",
     "file": "tai-lieu/De_Thi_HSG_Toan_7_Trung_Vuong_2025-2026.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề thi học sinh giỏi Toán 8 Trường THCS Tây Sơn năm học 2025-2026",
+    "truong": "THCS Tây Sơn",
+    "khoi": "Lớp 8",
+    "loai": "Học sinh giỏi",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Hoc_Sinh_Gioi_Toan_8_Tay_Son_2025-2026.pdf",
+    "file": "tai-lieu/De_Hoc_Sinh_Gioi_Toan_8_Tay_Son_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi học sinh giỏi cấp trường Toán 6 Trường THCS Nguyễn Huệ năm học 2025-2026",
+    "truong": "THCS Nguyễn Huệ",
+    "khoi": "Lớp 6",
+    "loai": "Học sinh giỏi",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Thi_HSG_Cap_Truong_Toan_6_Nguyen_Hue_2025-2026.pdf",
+    "file": "tai-lieu/De_Thi_HSG_Cap_Truong_Toan_6_Nguyen_Hue_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi học sinh giỏi cấp trường Toán 8 Trường THCS Kim Đồng năm học 2025-2026",
+    "truong": "THCS Kim Đồng",
+    "khoi": "Lớp 8",
+    "loai": "Học sinh giỏi",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Thi_HSG_Cap_Truong_Toan_8_Kim_Dong_2025-2026.pdf",
+    "file": "tai-lieu/De_Thi_HSG_Cap_Truong_Toan_8_Kim_Dong_2025-2026.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi học sinh giỏi cấp trường Toán 8 Trường THCS Nguyễn Huệ năm học 2025-2026",
+    "truong": "THCS Nguyễn Huệ",
+    "khoi": "Lớp 8",
+    "loai": "Học sinh giỏi",
+    "nam": "2025-2026",
+    "pdf": "tai-lieu/De_Thi_HSG_Cap_Truong_Toan_8_Nguyen_Hue_2025-2026.pdf",
+    "file": "tai-lieu/De_Thi_HSG_Cap_Truong_Toan_8_Nguyen_Hue_2025-2026.docx",
+    "auto": true
   }
 ]
