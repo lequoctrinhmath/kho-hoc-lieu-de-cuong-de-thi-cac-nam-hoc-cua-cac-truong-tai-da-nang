@@ -1478,5 +1478,35 @@
     "pdf": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_7_Nguyen_Thien_Thuat_2026-2027.pdf",
     "file": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_7_Nguyen_Thien_Thuat_2026-2027.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề cương ôn tập giữa kì 1 Toán 9 Trường THCS Nguyen Chon năm học 2026-2027",
+    "truong": "THCS Nguyen Chon",
+    "khoi": "Lớp 9",
+    "loai": "Đề cương",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_9_Nguyen_Chon_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_9_Nguyen_Chon_2026-2027.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi giữa kì 1 Toán 10 Trường THPT Trần Phú năm học 2026-2027 – Mã đề 930",
+    "truong": "THPT Trần Phú",
+    "khoi": "Lớp 10",
+    "loai": "Giữa kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Giua_Ki_1_Toan_10_Tran_Phu_2026-2027_Ma_De_930.pdf",
+    "file": "tai-lieu/De_Giua_Ki_1_Toan_10_Tran_Phu_2026-2027_Ma_De_930.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi giữa kì 1 Toán 6 Trường THCS Huỳnh Thúc Kháng năm học 2026-2027 – Mã đề 2",
+    "truong": "THCS Huỳnh Thúc Kháng",
+    "khoi": "Lớp 6",
+    "loai": "Giữa kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Giua_Ki_1_Toan_6_Huynh_Thuc_Khang_2026-2027_Ma_De_2.pdf",
+    "file": "tai-lieu/De_Giua_Ki_1_Toan_6_Huynh_Thuc_Khang_2026-2027_Ma_De_2.docx",
+    "auto": true
   }
 ]
