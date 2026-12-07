@@ -1588,5 +1588,35 @@
     "pdf": "tai-lieu/De_Giua_Ki_1_Toan_9_Kim_Dong_2026-2027_Ma_De_A.pdf",
     "file": "tai-lieu/De_Giua_Ki_1_Toan_9_Kim_Dong_2026-2027_Ma_De_A.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề cương ôn tập giữa kì 1 Toán 8 Trường THCS Phan Đình Phùng năm học 2026-2027",
+    "truong": "THCS Phan Đình Phùng",
+    "khoi": "Lớp 8",
+    "loai": "Đề cương",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_8_Phan_Dinh_Phung_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_8_Phan_Dinh_Phung_2026-2027.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề cương ôn tập giữa kì 1 Toán 9 Trường THCS Huynh Ba Chanh năm học 2026-2027",
+    "truong": "THCS Huynh Ba Chanh",
+    "khoi": "Lớp 9",
+    "loai": "Đề cương",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_9_Huynh_Ba_Chanh_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_9_Huynh_Ba_Chanh_2026-2027.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề cương ôn tập giữa kì 1 Toán 9 Trường THCS Kim Đồng năm học 2026-2027",
+    "truong": "THCS Kim Đồng",
+    "khoi": "Lớp 9",
+    "loai": "Đề cương",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_9_Kim_Dong_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuong_On_Tap_Giua_Ki_1_Toan_9_Kim_Dong_2026-2027.docx",
+    "auto": true
   }
 ]
