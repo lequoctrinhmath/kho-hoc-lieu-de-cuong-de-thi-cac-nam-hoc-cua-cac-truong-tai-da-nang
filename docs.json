@@ -1678,5 +1678,45 @@
     "pdf": "tai-lieu/De_Giua_Ki_1_Toan_9_Nguyen_Van_Linh_2026-2027.pdf",
     "file": "tai-lieu/De_Giua_Ki_1_Toan_9_Nguyen_Van_Linh_2026-2027.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề thi giữa kì 1 Toán 10 Trường THPT Le Quy Don năm học 2026-2027 – Mã đề 104",
+    "truong": "THPT Le Quy Don",
+    "khoi": "Lớp 10",
+    "loai": "Giữa kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Giua_Ki_1_Toan_10_Le_Quy_Don_2026-2027_Ma_De_104.pdf",
+    "file": "tai-lieu/De_Giua_Ki_1_Toan_10_Le_Quy_Don_2026-2027_Ma_De_104.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi giữa kì 1 Toán 7 Trường THCS Nguyễn Trãi năm học 2026-2027 – De Chinh Thuc 1",
+    "truong": "THCS Nguyễn Trãi",
+    "khoi": "Lớp 7",
+    "loai": "Giữa kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Giua_Ki_1_Toan_7_Nguyen_Trai_2026-2027_De_Chinh_Thuc_1.pdf",
+    "file": "tai-lieu/De_Giua_Ki_1_Toan_7_Nguyen_Trai_2026-2027_De_Chinh_Thuc_1.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi giữa kì 1 Toán 9 Trường THCS Nam Phuoc năm học 2026-2027",
+    "truong": "THCS Nam Phuoc",
+    "khoi": "Lớp 9",
+    "loai": "Giữa kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Giua_Ki_1_Toan_9_Nam_Phuoc_2026-2027.pdf",
+    "file": "tai-lieu/De_Giua_Ki_1_Toan_9_Nam_Phuoc_2026-2027.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi giữa kì 1 Toán 9 Trường THCS Nguyễn Huệ năm học 2026-2027 – Đề A",
+    "truong": "THCS Nguyễn Huệ",
+    "khoi": "Lớp 9",
+    "loai": "Giữa kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Giua_Ki_1_Toan_9_Nguyen_Hue_2026-2027_De_A.pdf",
+    "file": "tai-lieu/De_Giua_Ki_1_Toan_9_Nguyen_Hue_2026-2027_De_A.docx",
+    "auto": true
   }
 ]
