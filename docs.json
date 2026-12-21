@@ -1718,5 +1718,35 @@
     "pdf": "tai-lieu/De_Giua_Ki_1_Toan_9_Nguyen_Hue_2026-2027_De_A.pdf",
     "file": "tai-lieu/De_Giua_Ki_1_Toan_9_Nguyen_Hue_2026-2027_De_A.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 1 Toán 11 Trường THPT Trần Phú năm học 2026-2027 – Mã đề 238",
+    "truong": "THPT Trần Phú",
+    "khoi": "Lớp 11",
+    "loai": "Cuối kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_11_Tran_Phu_2026-2027_Ma_De_238.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_1_Toan_11_Tran_Phu_2026-2027_Ma_De_238.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 1 Toán 12 Trường THPT Trần Phú năm học 2026-2027 – Mã đề 223",
+    "truong": "THPT Trần Phú",
+    "khoi": "Lớp 12",
+    "loai": "Cuối kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_12_Tran_Phu_2026-2027_Ma_De_223.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_1_Toan_12_Tran_Phu_2026-2027_Ma_De_223.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề cương ôn tập cuối kì 1 Toán 6 Trường THCS Trưng Vương năm học 2026-2027",
+    "truong": "THCS Trưng Vương",
+    "khoi": "Lớp 6",
+    "loai": "Đề cương",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_1_Toan_6_Trung_Vuong_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_1_Toan_6_Trung_Vuong_2026-2027.docx",
+    "auto": true
   }
 ]
