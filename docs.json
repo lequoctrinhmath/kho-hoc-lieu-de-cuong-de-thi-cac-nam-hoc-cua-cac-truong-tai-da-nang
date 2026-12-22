@@ -1748,5 +1748,25 @@
     "pdf": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_1_Toan_6_Trung_Vuong_2026-2027.pdf",
     "file": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_1_Toan_6_Trung_Vuong_2026-2027.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 1 Toán 10 Trường THPT Chuyên Lê Quý Đôn năm học 2026-2027 – Mã đề 102",
+    "truong": "THPT Chuyên Lê Quý Đôn",
+    "khoi": "Lớp 10",
+    "loai": "Cuối kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_10_Chuyen_Le_Quy_Don_2026-2027_Ma_De_102.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_1_Toan_10_Chuyen_Le_Quy_Don_2026-2027_Ma_De_102.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề cương ôn tập cuối kì 1 Toán 9 Trường THCS Nguyễn Huệ năm học 2026-2027",
+    "truong": "THCS Nguyễn Huệ",
+    "khoi": "Lớp 9",
+    "loai": "Đề cương",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_1_Toan_9_Nguyen_Hue_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuong_On_Tap_Cuoi_Ki_1_Toan_9_Nguyen_Hue_2026-2027.docx",
+    "auto": true
   }
 ]
