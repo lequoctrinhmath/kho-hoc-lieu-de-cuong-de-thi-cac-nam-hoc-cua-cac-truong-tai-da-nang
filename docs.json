@@ -1918,5 +1918,25 @@
     "pdf": "tai-lieu/De_Giua_Ki_1_Toan_7_Kim_Dong_2026-2027_De_A.pdf",
     "file": "tai-lieu/De_Giua_Ki_1_Toan_7_Kim_Dong_2026-2027_De_A.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 1 Toán 12 Trường THPT Son Tra năm học 2026-2027 – Mã đề 0301",
+    "truong": "THPT Son Tra",
+    "khoi": "Lớp 12",
+    "loai": "Cuối kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_12_Son_Tra_2026-2027_Ma_De_0301.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_1_Toan_12_Son_Tra_2026-2027_Ma_De_0301.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 1 Toán 7 Trường THCS Trưng Vương năm học 2026-2027",
+    "truong": "THCS Trưng Vương",
+    "khoi": "Lớp 7",
+    "loai": "Cuối kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_7_Trung_Vuong_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_1_Toan_7_Trung_Vuong_2026-2027.docx",
+    "auto": true
   }
 ]
