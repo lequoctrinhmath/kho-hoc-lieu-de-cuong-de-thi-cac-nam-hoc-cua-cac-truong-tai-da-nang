@@ -1958,5 +1958,25 @@
     "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_7_Hoa_Cuong_2026-2027.pdf",
     "file": "tai-lieu/De_Cuoi_Ki_1_Toan_7_Hoa_Cuong_2026-2027.docx",
     "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 1 Toán 6 Trường THCS Nguyễn Huệ năm học 2026-2027",
+    "truong": "THCS Nguyễn Huệ",
+    "khoi": "Lớp 6",
+    "loai": "Cuối kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_6_Nguyen_Hue_2026-2027.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_1_Toan_6_Nguyen_Hue_2026-2027.docx",
+    "auto": true
+  },
+  {
+    "ten": "Đề thi cuối kì 1 Toán 8 Trường THCS&THPT Nguyễn Khuyến năm học 2026-2027 – De So 3",
+    "truong": "THCS&THPT Nguyễn Khuyến",
+    "khoi": "Lớp 8",
+    "loai": "Cuối kì I",
+    "nam": "2026-2027",
+    "pdf": "tai-lieu/De_Cuoi_Ki_1_Toan_8_Nguyen_Khuyen_2026-2027_De_So_3.pdf",
+    "file": "tai-lieu/De_Cuoi_Ki_1_Toan_8_Nguyen_Khuyen_2026-2027_De_So_3.docx",
+    "auto": true
   }
 ]
